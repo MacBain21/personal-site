@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-canvas text-charcoal font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .editorial-container {
+    @apply max-w-7xl mx-auto px-6 lg:px-8;
+  }
+
+  .editorial-prose {
+    @apply max-w-2xl text-base leading-relaxed text-charcoal-light;
+  }
+
+  .gradient-editorial {
+    background: linear-gradient(135deg, #FAFAF9 0%, #F0F7FF 100%);
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-charcoal to-accent-600;
+  }
+}
